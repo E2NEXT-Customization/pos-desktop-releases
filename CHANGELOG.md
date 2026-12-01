@@ -2,6 +2,18 @@
 
 What changed in each A1ERP POS version. Newest first.
 
+## 1.11.42 — 2026-12-01
+
+Rolls up 1.11.36–1.11.42. Needs the matching `pos_offline` server update for the new screens.
+
+- **Two restaurants on one POS Profile.** Restaurant picker on purchases and expenses; per-restaurant closing figures on the closing slip; price edits go to the restaurant's price list; optional one slip per restaurant.
+- **Material requests** submit a Sales Order, can reuse a past request, show UOM, rate, line totals and a grand total.
+- **Stock Count** has a UOM column.
+- **Reports** can be printed, saved as PDF or CSV.
+- **Delivery** is its own line on the slip and is not split across restaurants.
+- **Closing** warns about pending expenses; the item-movement slip and closing slip follow the app language.
+- **Windows startup recovery** after an in-place upgrade (unreadable or off-screen window is reset).
+
 ## 1.11.35 — 2026-11-18
 
 - **Till logs are kept and sent to your server.** The app now writes its log to `%APPDATA%\pos-desktop\logs\` (14 days) and every 2 minutes sends new lines to the till's own server, without needing a working sign-in, so a disabled user or a wrong saved password can still be diagnosed remotely. Passwords, cookies and tokens are removed before anything is written. The server needs the matching `pos_offline` update; until then lines wait on the PC and are sent later.
