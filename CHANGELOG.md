@@ -2,6 +2,11 @@
 
 What changed in each A1ERP POS version. Newest first.
 
+## 1.11.43 — 2026-12-22
+
+- **Expenses sync as soon as they are saved.** Saving an expense now sends it to the server at once instead of waiting for the next sync cycle or Sync Now. Offline, it still waits and is sent later.
+- **The approval table updates by itself.** A new expense appears under "Expenses waiting for approval" once it has synced, without leaving the Expenses tab.
+
 ## 1.11.42 — 2026-12-01
 
 Rolls up 1.11.36–1.11.42. Needs the matching `pos_offline` server update for the new screens.
